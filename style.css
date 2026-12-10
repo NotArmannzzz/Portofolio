@@ -20,7 +20,7 @@ body {
 
 /* Hero Section */
 .hero-section {
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/Portofolio/assets/bg.jpg");
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("assets/bg.jpg");
   background-size: cover;
   background-position: center;
   color: white;
@@ -244,4 +244,55 @@ body {
   .card-body {
     padding: 20px;
   }
+}
+
+/* Project cards without screenshot */
+.project-icon {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 4rem;
+}
+
+.project-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-cta {
+  color: #0d6efd;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+/* Social links */
+.social-links a {
+  color: #212529;
+  font-size: 1.75rem;
+  margin: 0 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #0d6efd;
+}
+
+.navbar-scrolled {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.project-card .project-link {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card .card-body {
+  flex: 1;
+}
+
+.row.g-4 .project-card {
+  margin-bottom: 0;
 }
