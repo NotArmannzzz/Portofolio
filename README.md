@@ -7,7 +7,7 @@ Live: https://notarmannzzz.github.io/Portofolio/
 ## Isi
 
 - About Me dan Personal Skills
-- Daftar proyek (Sport Cars Showcase, Konco Space, BiCARA, NumeriX, Sportscar Showroom App, Tanur & Bara)
+- Daftar proyek (Sport Cars Showcase, Konco Space Customer App, Konco Space Admin Dashboard, BiCARA, NumeriX, Sportscar Showroom App, Tanur & Bara)
 - Form kontak
 
 ## Menjalankan secara lokal
