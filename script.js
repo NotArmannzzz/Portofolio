@@ -16,7 +16,7 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       // Close mobile menu after clicking
       const navbarCollapse = document.querySelector(".navbar-collapse");
       if (navbarCollapse.classList.contains("show")) {
-        navbarCollapse.classList.remove("show");
+        (bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false })).hide();
       }
     }
   });
@@ -32,34 +32,35 @@ window.addEventListener("scroll", function () {
   }
 });
 
-// Hire Me button functionality
-document.getElementById("hireMeBtn").addEventListener("click", function () {
-  alert("Thank you for your interest! Please contact me via the contact form below.");
-});
+// Contact form: membuka aplikasi email pengunjung dengan pesan yang sudah terisi.
+// Isi CONTACT_EMAIL dengan alamat email tujuan agar form aktif.
+const CONTACT_EMAIL = "";
 
-// Download CV button functionality
-document.getElementById("downloadCvBtn").addEventListener("click", function () {
-  alert("CV download functionality will be added soon!");
-});
-
-// Contact form submission
 document.getElementById("contactForm").addEventListener("submit", function (e) {
   e.preventDefault();
 
-  // Get form values
-  const name = this.querySelector('input[type="text"]').value;
-  const email = this.querySelector('input[type="email"]').value;
-  const message = this.querySelector("textarea").value;
+  const name = this.elements.name.value.trim();
+  const email = this.elements.email.value.trim();
+  const message = this.elements.message.value.trim();
+  const status = document.getElementById("formStatus");
 
-  // Here you would typically send the data to a server
-  console.log("Form submitted:", { name, email, message });
+  if (!CONTACT_EMAIL) {
+    status.innerHTML =
+      '<div class="alert alert-warning mb-0">Form kontak belum aktif. Silakan hubungi saya lewat GitHub dulu.</div>';
+    return;
+  }
 
-  // Show success message
-  alert(`Thank you, ${name}! Your message has been sent. I'll get back to you soon.`);
+  const subject = encodeURIComponent(`Pesan dari ${name} (portofolio)`);
+  const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
+  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
 
-  // Reset form
+  status.innerHTML =
+    '<div class="alert alert-success mb-0">Aplikasi email kamu akan terbuka. Tinggal tekan kirim di sana.</div>';
   this.reset();
 });
+
+// Footer year
+document.getElementById("year").textContent = new Date().getFullYear();
 
 // Initialize tooltips
 const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
