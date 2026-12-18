@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T13:00:00Z",
+  "title": "Design System: ARMANZZ Portofolio",
+  "extensions": {
+    "colorMeta": {
+      "milano-red": {
+        "role": "primary",
+        "displayName": "Milano Red",
+        "canonical": "#a90e02",
+        "tonalRamp": [
+          "#2c0602",
+          "#4a0a02",
+          "#6b0801",
+          "#8a0c02",
+          "#a90e02",
+          "#d0412f",
+          "#eb9a86",
+          "#fbdcd2"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Paint Shadow Red",
+        "canonical": "#6b0801",
+        "tonalRamp": [
+          "#1e0300",
+          "#350500",
+          "#4f0601",
+          "#6b0801",
+          "#8d2116",
+          "#b05045",
+          "#d49790",
+          "#f2d8d5"
+        ]
+      },
+      "red-ink": {
+        "role": "primary",
+        "displayName": "Sign Ink",
+        "canonical": "#2c0602",
+        "tonalRamp": [
+          "#160301",
+          "#2c0602",
+          "#4a1a14",
+          "#6a352d",
+          "#8d5a52",
+          "#b0857e",
+          "#d4b6b1",
+          "#f1e5e3"
+        ]
+      },
+      "lemon-chiffon": {
+        "role": "neutral",
+        "displayName": "Lemon Chiffon",
+        "canonical": "#fffbd4",
+        "tonalRamp": [
+          "#3a3618",
+          "#5e5828",
+          "#8a8240",
+          "#b8ae5e",
+          "#ddd282",
+          "#f3eab0",
+          "#fbf5c6",
+          "#fffbd4"
+        ]
+      },
+      "chiffon-deep": {
+        "role": "neutral",
+        "displayName": "Pressed Chiffon",
+        "canonical": "#f3eab0",
+        "tonalRamp": [
+          "#36301a",
+          "#59502b",
+          "#82773f",
+          "#ab9f58",
+          "#d2c67c",
+          "#f3eab0",
+          "#f9f3cf",
+          "#fdfaea"
+        ]
+      },
+      "chiffon-soft": {
+        "role": "neutral",
+        "displayName": "Peach Chiffon",
+        "canonical": "#f6d9ae",
+        "tonalRamp": [
+          "#4a3a20",
+          "#6e5733",
+          "#94784a",
+          "#b89a65",
+          "#d8ba86",
+          "#f6d9ae",
+          "#fae8cc",
+          "#fdf4e6"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#5c2a1f",
+        "tonalRamp": [
+          "#1f0d09",
+          "#3a1912",
+          "#5c2a1f",
+          "#7d4334",
+          "#9e6352",
+          "#c08f80",
+          "#dfc0b6",
+          "#f4e7e2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The painted name on the hero sign, ARMAN solid and DHITO in outline. One per page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles in red on chiffon with ink shade; second word in red outline."
+      },
+      "sign-heading": {
+        "displayName": "Sign heading",
+        "purpose": "Titles lettered in chiffon on a red sign; second word in chiffon outline. Contact sign runs larger."
+      },
+      "cover-word": {
+        "displayName": "Cover word",
+        "purpose": "Project name painted on a painted cover, over a Label-type subtitle."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project card names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; intros cap at 34rem, about text at 40rem."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Descriptions inside project and field cards only."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The single caption size: nav, chips, fact labels, tags, cover subtitles, card actions, field labels. Uppercase, weight 700-800."
+      }
+    },
+    "shadows": [
+      {
+        "name": "board-edge",
+        "value": "6px 6px 0 #2c0602",
+        "purpose": "Sheet-metal thickness under project cards, photos, the billiard and contact signs and the lead field card (chiffon field cards take it in Milano Red). Card hover lifts 4px to a 10px edge."
+      },
+      {
+        "name": "plate-edge",
+        "value": "4px 4px 0 #2c0602",
+        "purpose": "Edge under plates (buttons). Hover lifts 2px to 6px; active sinks 2px to 1px."
+      },
+      {
+        "name": "small-edge",
+        "value": "3px 3px 0 #2c0602",
+        "purpose": "Form fields only. Tags, chips and the nav plate are flat."
+      },
+      {
+        "name": "lettering-shade",
+        "value": "text-shadow: 0.045em 0.05em 0 #6b0801",
+        "purpose": "Painted drop shade under chiffon Bungee lettering on red and under cover words."
+      },
+      {
+        "name": "lettering-shade-ink",
+        "value": "text-shadow: 0.04em 0.045em 0 #2c0602",
+        "purpose": "Painted drop shade under red section titles on chiffon."
+      },
+      {
+        "name": "pinstripe-frame",
+        "value": "inset 0 0 0 5px #a90e02, inset 0 0 0 6.5px #fffbd4",
+        "purpose": "Second stripe of the double pinstripe frame inside every sign, on a 3px chiffon border inset 0.7rem."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "House easing for every state transition and the name paint."
+      },
+      {
+        "name": "state-transition",
+        "value": "0.2s-0.35s",
+        "purpose": "Lift and sink, colour swaps, nav underline."
+      },
+      {
+        "name": "name-paint",
+        "value": "paint 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both",
+        "purpose": "One-time left-to-right clip-path wipe on the hero name, second line at 0.45s; JS-gated, skipped under reduced motion."
+      },
+      {
+        "name": "ticker",
+        "value": "ticker 48s linear infinite",
+        "purpose": "Running board of tech logos; pauses on hover; static and wrapped under reduced motion."
+      },
+      {
+        "name": "card-in",
+        "value": "card-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "purpose": "Cards rise 0.75rem and fade in when a filter shows them."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "420px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "laptop",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Light Plate",
+      "kind": "button",
+      "refersTo": "plate-light",
+      "description": "Primary action on a red sign: chiffon plate, red lettering, Sign Ink edge.",
+      "html": "<div class=\"ds-red-ground\"><a class=\"ds-plate ds-plate-light\" href=\"#\">Lihat proyek</a></div>",
+      "css": ".ds-red-ground { background: #a90e02; padding: 1.5rem; border-radius: 1.1rem; } .ds-plate { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.8rem 1.35rem; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 1rem; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none; border-radius: 0.6rem; border: 2px solid transparent; cursor: pointer; box-shadow: 4px 4px 0 #2c0602; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-plate:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #2c0602; } .ds-plate:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #2c0602; } .ds-plate:focus-visible { outline: 3px solid #fffbd4; outline-offset: 3px; } .ds-plate-light { background: #fffbd4; color: #a90e02; } .ds-plate-light:hover { background: #f3eab0; }"
+    },
+    {
+      "name": "Line Plate",
+      "kind": "button",
+      "refersTo": "plate-line",
+      "description": "Secondary action on a red sign: chiffon outline plate on an ink edge.",
+      "html": "<div class=\"ds-red-ground\"><a class=\"ds-plate ds-plate-line\" href=\"#\">GitHub <svg class=\"ds-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 3h8v8M13 3 3 13\"/></svg></a></div>",
+      "css": ".ds-red-ground { background: #a90e02; padding: 1.5rem; border-radius: 1.1rem; } .ds-plate { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.8rem 1.35rem; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 1rem; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none; border-radius: 0.6rem; border: 2px solid transparent; cursor: pointer; box-shadow: 4px 4px 0 #2c0602; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-plate:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #2c0602; } .ds-plate:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #2c0602; } .ds-plate:focus-visible { outline: 3px solid #fffbd4; outline-offset: 3px; } .ds-plate-line { color: #fffbd4; border-color: #fffbd4; } .ds-plate-line:hover { background: rgba(255, 251, 212, 0.14); } .ds-ico { width: 0.9em; height: 0.9em; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Project filter, painted flat: hover changes only the background to a 10% red wash; pressed fills red with chiffon text. No edge, no lift.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" type=\"button\" aria-pressed=\"true\">Semua <span class=\"ds-count\">7</span></button><button class=\"ds-chip\" type=\"button\" aria-pressed=\"false\">Web <span class=\"ds-count\">5</span></button></div>",
+      "css": ".ds-chips { display: flex; gap: 0.6rem; flex-wrap: wrap; background: #fffbd4; padding: 1rem; } .ds-chip { display: inline-flex; align-items: center; gap: 0.5rem; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.55rem 0.95rem; color: #a90e02; background: #fffbd4; border: 2px solid #a90e02; border-radius: 0.5rem; cursor: pointer; transition: background-color 0.2s, color 0.2s; } .ds-count { font-family: Bungee, Archivo, sans-serif; font-weight: 400; } .ds-chip:hover { background: rgba(169, 14, 2, 0.1); } .ds-chip[aria-pressed=\"true\"] { background: #a90e02; color: #fffbd4; } .ds-chip:focus-visible { outline: 3px solid #a90e02; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Chiffon field on the red contact sign: ink border and edge, chiffon label, chiffon focus ring.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-f\">Nama</label><input id=\"ds-f\" type=\"text\"></div>",
+      "css": ".ds-field { display: grid; gap: 0.4rem; background: #a90e02; padding: 1.25rem; border-radius: 1.1rem; } .ds-field label { font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: #fffbd4; } .ds-field input { font: 1.0625rem/1.6 Archivo, system-ui, sans-serif; color: #2c0602; background: #fffbd4; border: 2px solid #2c0602; border-radius: 0.5rem; padding: 0.75rem 0.9rem; caret-color: #a90e02; box-shadow: 3px 3px 0 #2c0602; } .ds-field input:focus-visible { outline: 3px solid #fffbd4; outline-offset: 2px; }"
+    },
+    {
+      "name": "Top Bar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "Sticky chiffon bar: Bungee wordmark, uppercase links with painted underline, Kontak as a flat red plate that deepens to Paint Shadow Red on hover.",
+      "html": "<header class=\"ds-topbar\"><a class=\"ds-brand\" href=\"#\">ARMANZZ</a><ul class=\"ds-nav\"><li><a href=\"#\">Proyek</a></li><li><a href=\"#\">Tentang</a></li><li><a class=\"ds-cta\" href=\"#\">Kontak</a></li></ul></header>",
+      "css": ".ds-topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.75rem; padding: 0 1.25rem; background: #fffbd4; border-bottom: 2px solid #a90e02; color: #2c0602; } .ds-brand { font-family: Bungee, Archivo, sans-serif; font-size: 1.25rem; color: #a90e02; text-decoration: none; letter-spacing: 0.02em; } .ds-nav { display: flex; align-items: center; gap: 2rem; margin: 0; padding: 0; list-style: none; } .ds-nav a { font-family: Archivo, system-ui, sans-serif; font-weight: 700; font-size: 0.85rem; text-decoration: none; text-transform: uppercase; letter-spacing: 0.06em; color: inherit; padding: 0.4rem 0; background: linear-gradient(#a90e02, #a90e02) left bottom / 0 2px no-repeat; transition: background-size 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s; } .ds-nav a:hover { color: #a90e02; background-size: 100% 2px; } .ds-nav a.ds-cta { padding: 0.45rem 0.9rem; background: #a90e02; color: #fffbd4; border-radius: 0.45rem; transition: background-color 0.2s; } .ds-nav a.ds-cta:hover { color: #fffbd4; background: #6b0801; } .ds-nav a:focus-visible { outline: 3px solid #a90e02; outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Painted board with a painted cover, flat cover tag, Label-type cover subtitle, stack tags and dashed action line; lifts on its edge. Screenshot projects span two columns with a 24/11 cover over the body.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-cover\"><span class=\"ds-word\">NumeriX</span><span class=\"ds-sub\">trapesium &middot; interpolasi &middot; regresi</span><span class=\"ds-tag\">Web</span></span><span class=\"ds-body\"><span class=\"ds-title\">NumeriX</span><span class=\"ds-desc\">Kalkulator metode numerik berbasis web.</span><span class=\"ds-stack\"><span>Python</span><span>Flask</span></span><span class=\"ds-go\">Lihat repo <svg class=\"ds-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 3h8v8M13 3 3 13\"/></svg></span></span></a>",
+      "css": ".ds-card { display: flex; flex-direction: column; max-width: 22rem; text-decoration: none; color: #2c0602; background: #fffbd4; border: 3px solid #a90e02; border-radius: 1.1rem; overflow: hidden; box-shadow: 6px 6px 0 #2c0602; font-family: Archivo, system-ui, sans-serif; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-card:hover, .ds-card:focus-visible { transform: translate(-4px, -4px); box-shadow: 10px 10px 0 #2c0602; outline: none; } .ds-cover { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 0.35rem; aspect-ratio: 16 / 10; padding: 1.25rem 1.4rem; background: #a90e02; color: #fffbd4; border-bottom: 3px solid #a90e02; } .ds-cover::before { content: \"\"; position: absolute; inset: 0.55rem; border: 2px solid currentColor; border-radius: 0.6rem; opacity: 0.55; } .ds-word { position: relative; font-family: Bungee, Archivo, sans-serif; font-size: 2rem; line-height: 0.95; text-transform: uppercase; text-shadow: 0.05em 0.06em 0 #6b0801; } .ds-sub { position: relative; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; } .ds-tag { position: absolute; top: 0.95rem; right: 0.95rem; font-weight: 800; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.3rem 0.65rem; background: #fffbd4; color: #a90e02; border: 2px solid #a90e02; border-radius: 0.4rem; } .ds-body { position: relative; display: flex; flex-direction: column; gap: 0.6rem; padding: 1.25rem 1.4rem 1.4rem; } .ds-title { font-weight: 800; font-size: 1.2rem; line-height: 1.2; } .ds-desc { color: #5c2a1f; font-size: 0.97rem; line-height: 1.6; } .ds-stack { display: flex; flex-wrap: wrap; gap: 0.4rem; } .ds-stack span { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.3rem 0.65rem; border-radius: 0.35rem; background: #a90e02; color: #fffbd4; } .ds-go { display: inline-flex; align-items: center; gap: 0.4rem; padding-top: 0.75rem; border-top: 1.5px dashed rgba(169, 14, 2, 0.45); font-weight: 800; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #a90e02; } .ds-go .ds-ico { transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-card:hover .ds-go .ds-ico { transform: translate(2px, -2px); } .ds-ico { width: 0.9em; height: 0.9em; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Sign",
+      "kind": "custom",
+      "refersTo": "sign",
+      "description": "Red painted board with double pinstripe frame, corner nail-heads, two-tone Bungee heading and board edge.",
+      "html": "<div class=\"ds-sign\"><h2 class=\"ds-sign-heading\">Ayo <span class=\"ds-outline\">ngobrol</span></h2><p>Cara tercepat menghubungi saya lewat GitHub.</p></div>",
+      "css": ".ds-sign { position: relative; isolation: isolate; background: #a90e02; color: #fffbd4; border-radius: 1.1rem; padding: 2.5rem; font: 1.0625rem/1.6 Archivo, system-ui, sans-serif; box-shadow: 6px 6px 0 #2c0602; } .ds-sign::before { content: \"\"; position: absolute; inset: 0.7rem; border: 3px solid #fffbd4; border-radius: 0.65rem; box-shadow: inset 0 0 0 5px #a90e02, inset 0 0 0 6.5px #fffbd4; pointer-events: none; z-index: -1; } .ds-sign::after { content: \"\"; position: absolute; inset: 0.28rem; pointer-events: none; background: radial-gradient(circle, #6b0801 0 2.4px, transparent 3px) left top / 9px 9px no-repeat, radial-gradient(circle, #6b0801 0 2.4px, transparent 3px) right top / 9px 9px no-repeat, radial-gradient(circle, #6b0801 0 2.4px, transparent 3px) left bottom / 9px 9px no-repeat, radial-gradient(circle, #6b0801 0 2.4px, transparent 3px) right bottom / 9px 9px no-repeat; } .ds-sign-heading { margin: 0 0 1rem; font-family: Bungee, Archivo, sans-serif; font-weight: 400; font-size: 2.4rem; line-height: 0.95; text-transform: uppercase; color: #fffbd4; text-shadow: 0.045em 0.05em 0 #6b0801; } .ds-outline { color: transparent; -webkit-text-stroke: 0.035em #fffbd4; } .ds-sign p { margin: 0; }"
+    },
+    {
+      "name": "Running Board",
+      "kind": "custom",
+      "refersTo": "ticker",
+      "description": "Sign Ink ticker of technology names in Bungee; scrolls left, pauses on hover, static under reduced motion.",
+      "html": "<div class=\"ds-ticker\"><ul class=\"ds-track\"><li>C</li><li>Python</li><li>Laravel</li><li>Flutter</li><li>React</li><li>C</li><li>Python</li><li>Laravel</li><li>Flutter</li><li>React</li></ul></div>",
+      "css": ".ds-ticker { background: #2c0602; color: #fffbd4; border-radius: 0 0 1.1rem 1.1rem; overflow: hidden; padding-block: 1.1rem; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); } .ds-track { display: flex; width: max-content; gap: 2.5rem; margin: 0; padding: 0 1.25rem; list-style: none; } .ds-track li { font-family: Bungee, Archivo, sans-serif; font-size: 1.05rem; white-space: nowrap; } @media (prefers-reduced-motion: no-preference) { .ds-track { animation: ds-ticker 20s linear infinite; } .ds-ticker:hover .ds-track { animation-play-state: paused; } } @keyframes ds-ticker { to { transform: translateX(calc(-50% - 1.25rem)); } }"
+    },
+    {
+      "name": "Field Card",
+      "kind": "card",
+      "refersTo": "field-card",
+      "description": "Area of work: logo row, Bungee field name, description and dashed proof line. The first card is the red lead.",
+      "html": "<ul class=\"ds-fields\"><li class=\"ds-fc ds-fc-lead\"><span class=\"ds-fn\">Pemrograman C</span><span class=\"ds-fd\">Algoritma, logika, dan pemecahan masalah.</span></li><li class=\"ds-fc\"><span class=\"ds-fn\">Web frontend</span><span class=\"ds-fd\">HTML, CSS, JavaScript, React.</span><span class=\"ds-fp\">Dipakai di BiCARA</span></li></ul>",
+      "css": ".ds-fields { list-style: none; margin: 0; padding: 1rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; background: #fffbd4; } .ds-fc { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.3rem 1.3rem 1.4rem; border: 3px solid #a90e02; border-radius: 1.1rem; background: #fffbd4; color: #2c0602; box-shadow: 6px 6px 0 #a90e02; font-family: Archivo, system-ui, sans-serif; } .ds-fc-lead { background: #a90e02; color: #fffbd4; box-shadow: 6px 6px 0 #2c0602; } .ds-fn { font-family: Bungee, Archivo, sans-serif; font-size: 1.05rem; line-height: 1.1; text-transform: uppercase; } .ds-fd { font-size: 0.97rem; color: #5c2a1f; } .ds-fc-lead .ds-fd { color: #f6d9ae; } .ds-fp { margin-top: auto; padding-top: 0.65rem; border-top: 1.5px dashed rgba(169, 14, 2, 0.45); font-size: 0.85rem; font-weight: 700; color: #a90e02; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sign-Painter's Board",
+    "overview": "The page is a hand-painted shop sign of the kind Indonesian street sign-painters letter on sheet metal: a flat field of Milano Red, Lemon Chiffon lettering with a dark-red drop shade, a double pinstripe frame with rounded corners, and a painted nail-head in each corner. Every board is a cut plate of metal, and its thickness shows: a solid Sign Ink edge offset down-right under signs, cards, photos and buttons. The first screen is one such board nearly full width, carrying the name (\"ARMAN\" solid, \"DHITO\" in outline lettering), a role line, two plates, four small fact plates and a daytime photo taped on at a tilt; a Sign Ink running board of technology logos hangs underneath it.\n\nThe system is two-colour by commitment (palette pinned by the owner) and gets its range from tone, not from extra hues: deep red for paint shadow, near-black red for ink and plate edge, a deeper chiffon for pressed states and light covers, a peach chiffon for secondary text on red. Projects are painted boards in a filterable grid: each has a cover (a real screenshot, or a painted cover lettered in Bungee on red, ink or chiffon), a title, stack tags and a dashed-rule action line. Projects with real screenshots run double-width, a wide cover over the body. Photography runs unfiltered, taped on, or framed in a thick red border, and is never tinted.\n\nThe build rejects the greeting hero with typewriter text, icon-glyph cards, gradient fills and soft ambient shadows.",
+    "keyCharacteristics": [
+      "Flat painted fields of Milano Red and Lemon Chiffon; no third hue.",
+      "Bungee for every painted word (name, section titles, cover words, filter counts, field names); Archivo for everything read.",
+      "Two-tone titles: one word solid, one word in outline lettering in the same paint.",
+      "Solid offset plate edge in Sign Ink only on real plates (6px on boards, cards and photos, 4px on plates, 3px on form fields); a hover lifts the plate and widens the edge, a press sinks it. Small parts (tags, chips, the nav plate) sit flat.",
+      "Double pinstripe frame plus four corner nail-heads on every red sign.",
+      "Real technology logos (Simple Icons) in chiffon or red, never generic glyph icons.",
+      "The name is \"painted on\" once at load with a left-to-right brush wipe."
+    ],
+    "rules": [
+      {
+        "name": "The Two Paints Rule",
+        "body": "Every surface is Milano Red, Lemon Chiffon, or one of their listed tones. New colours are not introduced. Technology logos are recoloured to chiffon or red, never shown in brand colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flip Rule",
+        "body": "On red or ink, text is chiffon; on chiffon, text is ink or red. A state change either swaps the pair whole (background and text together) or shifts the background within its own paint (red to Paint Shadow Red, chiffon to Pressed Chiffon or a 10% red wash), never the text alone.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Caption Rule",
+        "body": "There is a single label size (0.85rem). Rank among small text comes from weight (700/800) and capitals, never from a further size step.",
+        "section": "typography"
+      },
+      {
+        "name": "The Painted Words Rule",
+        "body": "Bungee is only for words the sign-painter would paint: names, titles, cover words, counts, field names. It never sets a sentence of body copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two-Tone Title Rule",
+        "body": "A section or sign title paints one word solid and the next word in outline (a 0.035em stroke in the same paint, no shade). Outline is for a second word, never a whole title.",
+        "section": "typography"
+      },
+      {
+        "name": "The Metal Edge Rule",
+        "body": "Lift is shown only as a solid edge offset equally right and down, sized by the object (3, 4 or 6px). It belongs to real plates only, never to tags, chips or the nav plate. It is Sign Ink by default; the build also uses Milano Red under chiffon field cards. Never blur it, never colour it outside the reds, never offset it in another direction.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lift and Sink Rule",
+        "body": "On plates and cards, hover moves the plate up-left and widens the edge by the same amount; press moves it down-right and narrows it. The plate's far corner stays put.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build every surface from Milano Red and Lemon Chiffon, with Paint Shadow Red, Sign Ink, Pressed Chiffon, Peach Chiffon and Faded Ink for tone.",
+      "**Do** letter names, titles, cover words and counts in uppercase Bungee with the painted drop shade, and paint the second word of a title in outline.",
+      "**Do** stand real plates on a solid Sign Ink edge (6px boards, cards and photos, 4px buttons, 3px form fields) and move it with the Lift and Sink Rule; paint tags, chips and the nav plate flat.",
+      "**Do** frame red signs with the double pinstripe and four corner nail-heads.",
+      "**Do** give every project a cover: its real screenshot when one exists (and run it double-width, cover over body), otherwise a painted cover in red, ink or pressed chiffon.",
+      "**Do** show technology as real logos recoloured to chiffon or red.",
+      "**Do** keep small text at the single 0.85rem label size and rank it with weight and capitals.",
+      "**Do** show photographs unfiltered, taped on a chiffon mount or inside a thick red frame, at a slight tilt.",
+      "**Do** stop the running board and every entrance under reduced motion."
+    ],
+    "donts": [
+      "**Don't** introduce a third hue, a gradient fill, or a tinted overlay on photos.",
+      "**Don't** blur a shadow or use an ambient drop shadow; depth is the solid metal edge or painted shade only.",
+      "**Don't** use generic glyph icons in cards; use the technology's own logo or nothing.",
+      "**Don't** set body sentences in Bungee, or add another small text size.",
+      "**Don't** outline a whole title or put an outline word in a third colour.",
+      "**Don't** give tags, chips or the nav plate an offset edge or a lift; that is for real plates.",
+      "**Don't** animate beyond the one-time name paint, the running board and state transitions."
+    ]
+  }
+}
